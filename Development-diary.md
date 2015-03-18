@@ -1,0 +1,2 @@
+**15.03.2015** _(3 hours)_ Setting up the Ruby environment, added the image model and achieved a functional very early development version with working image uploading.
+**16.03.2015"" _(* hours)_ Installed bootstrap, added User- and Tag-models. Achieved a clean looking interface for viewing uploaded images.
