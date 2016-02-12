@@ -1,6 +1,6 @@
-ClixitGallery is an Ruby on Rails -powered image gallery with user authentication and image-tagging functionality. The purpose of ClixitGallery is to provide an easy way to keep a collection of images that can be filtered by their tags for later viewing.
+Papyrus is an Ruby on Rails -powered image gallery with user authentication and image-tagging functionality. The purpose of Papyrus is to provide an easy way to keep a collection of images that can be filtered by their tags for later viewing.
 
-[dev diary](https://github.com/serdion/ClixitGallery/wiki/Development-diary)
+[dev diary](https://github.com/serdion/Papyrus/wiki/Development-diary)
 
 ##Use cases
 The software has the following main use-cases:
@@ -11,7 +11,7 @@ The software has the following main use-cases:
 - Signing in
 
 ##Models
-<img src="https://github.com/serdion/ClixitGallery/raw/master/docs/yuml.png"/>
+<img src="https://github.com/serdion/Papyrus/raw/master/docs/yuml.png"/>
 
 ##How to
 1. Sign up
